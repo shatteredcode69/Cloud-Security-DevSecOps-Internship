@@ -1,0 +1,25 @@
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*.tfstate*
+.terraform/
+
+# Personal documents
+*offer*letter*
+private/
+
+# Dependencies, builds, logs
+node_modules/
+__pycache__/
+.venv/
+dist/
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
